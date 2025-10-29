@@ -1,0 +1,34 @@
+Algoritmo "Cálculo de Idade"
+// Disciplina   : [Linguagem e Lógica de Programação]
+// Professor   : Gustavo Guanabara
+// Descrição   : Calcular idade do usuário com base no ano de nasc. e ano atual.
+// Autor(a)    : Kaíque Ferreira dos Santos
+// Data atual  : 29/10/2025
+Var
+   ano_nasc, ano_atual, idade: Inteiro
+
+
+
+Inicio
+   Escreval("           ---------------------------------")
+   Escreval ("             Olá, Seja Muito Bem Vindo!(a)")
+   Escreval ("           ---------------------------------")
+   Escreval ("Hoje vamos calcular sua idade!!")
+   Escreva ("Em qual ano nós estamos?: ")
+   Leia (ano_atual)
+   Escreva ("E em qual ano você nasceu?: ")
+   Leia (ano_nasc)
+   Se ano_nasc >= ano_atual entao
+      Escreval ("Digite números válidos")
+   Fimse
+   idade <- ano_atual - ano_nasc
+   Escreval ("Sua idade atual é de", (idade)," anos!")
+   Se idade >= 18 Entao
+      Escreval ("Você já atingiu a maioridade e pode tirar sua CNH!")
+   Senao idade <= 18
+      Escreval ("Você ainda não atingiu a maioridade, e não está apto a tirar sua CNH.")
+   Fimse
+   Escreval ("-----------------------------------------------------")
+   Escreval ("Obrigado por utilizar o nosso produto, até a proxima!")
+   Escreval ("-----------------------------------------------------")
+Fimalgoritmo
